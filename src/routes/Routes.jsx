@@ -1,10 +1,12 @@
-import Root from "../layout/Root";
+
 import { createBrowserRouter } from "react-router-dom";
-import Home from '../pages/home/Home';
-import Portfolio from "../pages/portfolio/Portfolio";
-import Blog from "../pages/blog/Blog";
-import Contact from "../pages/contact/Contact";
-import Shop from "../pages/shop/Shop";
+import Root from "../components/root/Root";
+import Home from "../components/home/Home";
+import Portfolio from './../components/portfolio/Portfolio';
+import Contact from './../components/contact/Contact';
+import Blog from './../components/blog/Blog';
+import Shop from './../components/shop/Shop';
+
 
 
 const routes = createBrowserRouter([
