@@ -1,11 +1,9 @@
-import { Outlet } from "react-router-dom";
 
-
-
+import Home from './../home/Home';
 const Root = () => {
   return (
-    <div className="font-mukta text-me-text">
-        <Outlet></Outlet>
+    <div>
+      <Home></Home>
     </div>
   );
 };

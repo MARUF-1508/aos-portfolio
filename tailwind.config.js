@@ -10,7 +10,7 @@ export default {
     },
     extend: {
       colors: {
-        "me-primary": "#3377bc",
+        "me-primary": "#2b60de",
         "me-secondary": "#292929",
         "me-bg-social": "#313131",
         "me-bg-folio": "#343434",
